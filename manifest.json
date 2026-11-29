@@ -693,6 +693,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks-banner/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.1.12",
+        "changelog": "Fixed: the banner didn't move on by itself on computers with animations turned off (Windows \"Animation effects\", or \"reduce motion\"). It now does, with an instant change instead of a slide. Fixed: on TVs, autoplay stopped as soon as the banner had focus, which is right away on the home screen. It now keeps going, and the focus moves along with it. Fixed: background trailers were switched off on computers with animations turned off. Fixed: local trailers in a format the browser can't play (often .mkv) now play, converted by your server. Fixed: the reason a title was picked now shows with any Seasonal Picks 1.10 build, and also when the Seasonal Picks collection is ticked in Collections mode. New: Label style setting. The default is now Netflix style: a thin coloured bar and spaced capitals under the title. A coloured tag, a frosted pill, a corner ribbon, or words in the details line are also available. A little more space above the banner.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.1/SeasonalPicksBanner_1.0.1.12.zip",
+        "checksum": "c3ddfe9370b6d5984dc20dea4778cd51",
+        "timestamp": "2026-11-29T22:42:56.5743383Z"
+      },
+      {
+        "version": "1.0.1.11",
+        "changelog": "Fixed: the banner didn't move on by itself on computers with animations turned off (Windows \"Animation effects\", or \"reduce motion\"). It now does, with an instant change instead of a slide. Fixed: on TVs, autoplay stopped as soon as the banner had focus, which is right away on the home screen. It now keeps going, and the focus moves along with it. Fixed: background trailers were switched off on computers with animations turned off. Fixed: local trailers in a format the browser can't play (often .mkv) now play, converted by your server. Fixed: the reason a title was picked now shows with any Seasonal Picks 1.10 build, and also when the Seasonal Picks collection is ticked in Collections mode. New: Label style setting. The default is now Netflix style: a thin coloured bar and spaced capitals under the title. A coloured tag, a frosted pill, a corner ribbon, or words in the details line are also available. A little more space above the banner.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.1/SeasonalPicksBanner_1.0.1.11.zip",
+        "checksum": "6406c0b9e86122ace57a591d419252d5",
+        "timestamp": "2026-11-29T22:42:56.5743383Z"
+      },
+      {
         "version": "1.0.0.12",
         "changelog": "First release of Seasonal Picks Banner, a Netflix-style featured banner for the Jellyfin home screen, based on Editor's Choice by lachlandcp. It can be installed alongside Editor's Choice. Seasonal Picks mode shows the Seasonal Picks Editor's Choice collection: new titles, titles nobody has watched, and titles for the season. It's found automatically, even when hidden, and labels each title with why it's there. \"New Season Added\" label on shows whose newest season was added recently. Play starts playback straight away, resuming where you left off or playing the next episode of a series. More Info opens the details page. A details line under the title: rating, year, age rating, runtime or seasons, and genres. Optional background trailers (local files, or YouTube too) with a mute button, and a slow zoom on backdrops. Text is fitted to the banner so it never runs under the buttons. Heights can be set for desktop, phones and tablets, and TVs, or to Auto to scale with the screen, including 4K. Works with a TV remote: left and right move between the buttons and on to the next slide. The slider library is bundled, so the banner works on servers without internet access.",
         "targetAbi": "12.1.0.0",
