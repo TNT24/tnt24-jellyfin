@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/plugins-5-00a4dc" alt="5 plugins">
+  <img src="https://img.shields.io/badge/plugins-6-00a4dc" alt="6 plugins">
   <img src="https://img.shields.io/badge/Jellyfin-12.x%20%7C%2010.11.x-00a4dc" alt="Jellyfin 12.x and 10.11.x">
   <img src="https://img.shields.io/badge/notifications-Discord-5865f2" alt="Discord">
 </p>
@@ -34,6 +34,7 @@ Jellyfin installs the right build for your server (12.x or 10.11.x) by itself, a
 | <img src="https://raw.githubusercontent.com/TNT24/jellyfin-forced-subtitles/main/assets/logo.png" width="120" alt=""> | [**Forced Subtitles**](#forced-subtitles) | Fills in missing forced and foreign-language subtitles | 12.x, 10.11.x |
 | <img src="https://raw.githubusercontent.com/TNT24/jellyfin-plugin-franchise-collections/main/images/logo.png" width="120" alt=""> | [**Franchise Collections**](#franchise-collections) | Makes and maintains movie franchise collections | 12.x, 10.11.x |
 | <img src="https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks/main/docs/logo.png" width="120" alt=""> | [**Seasonal Picks**](#seasonal-picks) | Movie picks from your watch history and the time of year | 12.x, 10.11.x |
+| <img src="https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks-banner/main/assets/logo.png" width="120" alt=""> | [**Seasonal Picks Banner**](#seasonal-picks-banner) | A Netflix-style featured banner for the home screen | 12.x, 10.11.x |
 | <img src="https://raw.githubusercontent.com/TNT24/JellyfinThemeBuilder/main/assets/thumb.jpg" width="120" alt=""> | [**Theme Builder**](#theme-builder) | Restyle Jellyfin without writing CSS | 12.1+ |
 
 ---
@@ -89,6 +90,18 @@ Jellyfin's home screen never says "it's October, how about a horror film you hav
 - **Discord** announces each season when it starts, and can post one user's picks every day.
 
 [Read more →](https://github.com/TNT24/jellyfin-seasonal-picks)
+
+### Seasonal Picks Banner
+
+A big, Netflix-style featured banner at the top of the web home screen, made to show Seasonal Picks' **Editor's Choice** collection: new films and shows, ones nobody has watched yet, and titles for the season that's on.
+
+- **Play** starts the film or the next episode straight away, resuming where you left off. **More Info** opens the details page.
+- **Labels** say why each title is there: "New Season Added", "New release", "Christmas pick" or "Not watched yet".
+- **Background trailers** (optional) with a mute button, a slow zoom on backdrops, and a details line with year, age rating, runtime and genres.
+- **Fits every screen:** text never runs under the buttons, heights can be set per device or to Auto (4K included), and a TV remote moves across the buttons and slides.
+- Also shows a user's favourites, chosen collections, new releases or a random mix. Based on Editor's Choice by lachlandcp, and can be installed alongside it.
+
+[Read more →](https://github.com/TNT24/jellyfin-seasonal-picks-banner)
 
 ### Theme Builder
 
