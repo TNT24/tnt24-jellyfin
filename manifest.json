@@ -693,6 +693,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks-banner/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.6.12",
+        "changelog": "Fixed: after using the arrows, the next trailer stayed paused on its first frame (the pointer was still over the banner) while the backdrop zoomed. With trailers on, pointing at or focusing the banner no longer pauses the trailer or holds the slide: the banner keeps going, and only the pause button stops it. With trailers off, pointing at the banner still pauses it. The slow zoom stops while a trailer plays, easing the backdrop back to its normal size.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.6/SeasonalPicksBanner_1.0.6.12.zip",
+        "checksum": "f1e4a63f7745cbe3315626d9ccb5f268",
+        "timestamp": "2026-11-30T23:31:00.7254460Z"
+      },
+      {
+        "version": "1.0.6.11",
+        "changelog": "Fixed: after using the arrows, the next trailer stayed paused on its first frame (the pointer was still over the banner) while the backdrop zoomed. With trailers on, pointing at or focusing the banner no longer pauses the trailer or holds the slide: the banner keeps going, and only the pause button stops it. With trailers off, pointing at the banner still pauses it. The slow zoom stops while a trailer plays, easing the backdrop back to its normal size.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.6/SeasonalPicksBanner_1.0.6.11.zip",
+        "checksum": "2bf60ac150972ed65c976196055a2a15",
+        "timestamp": "2026-11-30T23:31:00.7254460Z"
+      },
+      {
         "version": "1.0.5.12",
         "changelog": "New: theme videos (the clip Jellyfin plays behind a details page) are used as trailers too, after a title's local trailer and before YouTube. They are files on your server, so they play well on TVs. On by default; see Trailers > Also use theme videos. New: Play trailers in TV layout (off by default). Local trailers and theme videos work best there. On TV, the remote's left and right also reach the mute button while a trailer plays. The console now says why a trailer couldn't play: YouTube's error in plain words (for example, the owner doesn't allow it on other sites), a YouTube player that stayed idle (usually its \"confirm you're not a bot\" check, or an ad blocker), or a local file the browser or server couldn't play.",
         "targetAbi": "12.1.0.0",
