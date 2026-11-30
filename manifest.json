@@ -693,6 +693,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks-banner/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.5.12",
+        "changelog": "New: theme videos (the clip Jellyfin plays behind a details page) are used as trailers too, after a title's local trailer and before YouTube. They are files on your server, so they play well on TVs. On by default; see Trailers > Also use theme videos. New: Play trailers in TV layout (off by default). Local trailers and theme videos work best there. On TV, the remote's left and right also reach the mute button while a trailer plays. The console now says why a trailer couldn't play: YouTube's error in plain words (for example, the owner doesn't allow it on other sites), a YouTube player that stayed idle (usually its \"confirm you're not a bot\" check, or an ad blocker), or a local file the browser or server couldn't play.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.5/SeasonalPicksBanner_1.0.5.12.zip",
+        "checksum": "de0482cbbbe4f72ef0c6b79d21c9d330",
+        "timestamp": "2026-11-30T23:18:40.6062448Z"
+      },
+      {
+        "version": "1.0.5.11",
+        "changelog": "New: theme videos (the clip Jellyfin plays behind a details page) are used as trailers too, after a title's local trailer and before YouTube. They are files on your server, so they play well on TVs. On by default; see Trailers > Also use theme videos. New: Play trailers in TV layout (off by default). Local trailers and theme videos work best there. On TV, the remote's left and right also reach the mute button while a trailer plays. The console now says why a trailer couldn't play: YouTube's error in plain words (for example, the owner doesn't allow it on other sites), a YouTube player that stayed idle (usually its \"confirm you're not a bot\" check, or an ad blocker), or a local file the browser or server couldn't play.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.5/SeasonalPicksBanner_1.0.5.11.zip",
+        "checksum": "17b3735d75208abd8352cb08d6bcf563",
+        "timestamp": "2026-11-30T23:18:40.6062448Z"
+      },
+      {
         "version": "1.0.4.12",
         "changelog": "Slower, smoother slide changes: a slide glides across in 0.9 seconds (a fade takes 1.4 seconds). A slide's text and buttons now fade in as it arrives, instead of rising into place. The banner stays at the top of Home when another plugin adds a row \"at the top\" (such as the Seasonal Picks home row). The browser console (and the TV app's Diagnostics) says why no trailer is playing: trailers off, no trailers known for these titles, or which trailer couldn't be played.",
         "targetAbi": "12.1.0.0",
