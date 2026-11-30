@@ -693,6 +693,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks-banner/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.2.12",
+        "changelog": "Fixed: on Samsung TVs and the Jellyfin desktop app (older built-in browsers) the backdrop picture didn't show, and the details line and the label had no spacing. Fixed: slides didn't animate on computers with animations turned off, and some slides stayed longer than the set time. A slide now keeps its time even while a trailer loads or fails, and a pause carries on where it left off. Trailers: each title now tries its local trailer, a converted copy, then up to three YouTube trailers, skipping ones YouTube won't let other sites play. YouTube players that are ready but idle are told to start. Trailers pause while you point at the banner and carry on when you move away (unless you've turned the sound on). New: Image position also offers Upper quarter and Lower quarter, and works in every layout, not just hero mode. New: when a slide arrives, its text and buttons rise gently into place.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.2/SeasonalPicksBanner_1.0.2.12.zip",
+        "checksum": "cf00ae88d425a3d50d875c247d10c621",
+        "timestamp": "2026-11-30T22:28:48.8546518Z"
+      },
+      {
+        "version": "1.0.2.11",
+        "changelog": "Fixed: on Samsung TVs and the Jellyfin desktop app (older built-in browsers) the backdrop picture didn't show, and the details line and the label had no spacing. Fixed: slides didn't animate on computers with animations turned off, and some slides stayed longer than the set time. A slide now keeps its time even while a trailer loads or fails, and a pause carries on where it left off. Trailers: each title now tries its local trailer, a converted copy, then up to three YouTube trailers, skipping ones YouTube won't let other sites play. YouTube players that are ready but idle are told to start. Trailers pause while you point at the banner and carry on when you move away (unless you've turned the sound on). New: Image position also offers Upper quarter and Lower quarter, and works in every layout, not just hero mode. New: when a slide arrives, its text and buttons rise gently into place.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.2/SeasonalPicksBanner_1.0.2.11.zip",
+        "checksum": "add50f077a6df1e60c30a12864beece0",
+        "timestamp": "2026-11-30T22:28:48.8546518Z"
+      },
+      {
         "version": "1.0.1.12",
         "changelog": "Fixed: the banner didn't move on by itself on computers with animations turned off (Windows \"Animation effects\", or \"reduce motion\"). It now does, with an instant change instead of a slide. Fixed: on TVs, autoplay stopped as soon as the banner had focus, which is right away on the home screen. It now keeps going, and the focus moves along with it. Fixed: background trailers were switched off on computers with animations turned off. Fixed: local trailers in a format the browser can't play (often .mkv) now play, converted by your server. Fixed: the reason a title was picked now shows with any Seasonal Picks 1.10 build, and also when the Seasonal Picks collection is ticked in Collections mode. New: Label style setting. The default is now Netflix style: a thin coloured bar and spaced capitals under the title. A coloured tag, a frosted pill, a corner ribbon, or words in the details line are also available. A little more space above the banner.",
         "targetAbi": "12.1.0.0",
