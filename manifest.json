@@ -693,6 +693,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks-banner/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.4.12",
+        "changelog": "Slower, smoother slide changes: a slide glides across in 0.9 seconds (a fade takes 1.4 seconds). A slide's text and buttons now fade in as it arrives, instead of rising into place. The banner stays at the top of Home when another plugin adds a row \"at the top\" (such as the Seasonal Picks home row). The browser console (and the TV app's Diagnostics) says why no trailer is playing: trailers off, no trailers known for these titles, or which trailer couldn't be played.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.4/SeasonalPicksBanner_1.0.4.12.zip",
+        "checksum": "1ae1e33914cad034a46331342038d4e2",
+        "timestamp": "2026-11-30T23:09:04.9651195Z"
+      },
+      {
+        "version": "1.0.4.11",
+        "changelog": "Slower, smoother slide changes: a slide glides across in 0.9 seconds (a fade takes 1.4 seconds). A slide's text and buttons now fade in as it arrives, instead of rising into place. The banner stays at the top of Home when another plugin adds a row \"at the top\" (such as the Seasonal Picks home row). The browser console (and the TV app's Diagnostics) says why no trailer is playing: trailers off, no trailers known for these titles, or which trailer couldn't be played.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.4/SeasonalPicksBanner_1.0.4.11.zip",
+        "checksum": "6ecb12ea9ad941c81037eef68c3e84fd",
+        "timestamp": "2026-11-30T23:09:04.9651195Z"
+      },
+      {
         "version": "1.0.3.12",
         "changelog": "Faster first start on Samsung TVs running the Jellyfin Desktop app: the banner no longer needs rewriting for the TV's older browser (Chromium 76), so it runs straight away after an update. A slide with a trailer now stays until the trailer has finished, then moves on. If the trailer is still loading when the slide's time is up, the slide waits for it, for up to 20 seconds after it appeared. Slides without a trailer, or whose trailer fails, keep their normal time.",
         "targetAbi": "12.1.0.0",
@@ -768,12 +784,12 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/JellyfinThemeBuilder/main/assets/thumb.jpg",
     "versions": [
       {
-        "version": "1.2.16.0",
-        "changelog": "TV: the Solid Accent Play button now only fills with the accent when it's selected, like every other button. Before, it looked selected while another button was, and turned grey when it actually was selected.",
+        "version": "1.2.17.0",
+        "changelog": "Seasonal Picks Banner (the successor to Editor's Choice) keeps its own look: card corners, shadows and borders, Hide Ratings, Home row spacing and title settings no longer change the banner, just as with Editor's Choice. Its buttons still follow your theme.",
         "targetAbi": "12.1.0.0",
-        "sourceUrl": "https://github.com/TNT24/JellyfinThemeBuilder/releases/download/v1.2.16/ThemeBuilder_1.2.16.0.zip",
-        "checksum": "938a3062a7ed4f5859848959d8080025",
-        "timestamp": "2026-11-09T13:34:50Z"
+        "sourceUrl": "https://github.com/TNT24/JellyfinThemeBuilder/releases/download/v1.2.17/ThemeBuilder_1.2.17.0.zip",
+        "checksum": "b8f836cab847d6fa4affef3d7f596954",
+        "timestamp": "2026-11-30T23:11:23Z"
       }
     ]
   }
