@@ -9,6 +9,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-completionist/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.3.1.12",
+        "changelog": "Checks are much quicker with a TMDb key: TMDb requests are no longer slowed to TVmaze's pace, and up to 20 seasons come in one request. Episode lists are kept on disk, so a server restart no longer means looking every show up again.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-completionist/releases/download/v1.3.1/Completionist_1.3.1.12_jellyfin-12.zip",
+        "checksum": "44157934ad9dfb2097441cab5ceb3b16",
+        "timestamp": "2026-12-01T23:37:42Z"
+      },
+      {
+        "version": "1.3.1.11",
+        "changelog": "Checks are much quicker with a TMDb key: TMDb requests are no longer slowed to TVmaze's pace, and up to 20 seasons come in one request. Episode lists are kept on disk, so a server restart no longer means looking every show up again.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-completionist/releases/download/v1.3.1/Completionist_1.3.1.11_jellyfin-10.11.zip",
+        "checksum": "cea129b6a7f83dd5944593a65e7acc26",
+        "timestamp": "2026-12-01T23:37:42Z"
+      },
+      {
         "version": "1.3.0.12",
         "changelog": "A Discord message with the poster when a show or collection is complete: the last missing episode or film turned up. Without a public server address the poster is uploaded from the server. On by default; switch it off with \"Celebrate completed shows and collections\".",
         "targetAbi": "12.0.0.0",
@@ -99,6 +115,22 @@
     "category": "Subtitles",
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-forced-subtitles/main/assets/logo.png",
     "versions": [
+      {
+        "version": "1.3.1.12",
+        "changelog": "Checks after a library scan are much quicker on network shares: files are only looked at when a subtitle is actually needed, instead of every video being checked on disk each time",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-forced-subtitles/releases/download/v1.3.1/ForcedSubtitles_1.3.1.12_jellyfin-12.zip",
+        "checksum": "c05c96aaab5065b298a6bdf086cab9fc",
+        "timestamp": "2026-12-01T23:41:48Z"
+      },
+      {
+        "version": "1.3.1.11",
+        "changelog": "Checks after a library scan are much quicker on network shares: files are only looked at when a subtitle is actually needed, instead of every video being checked on disk each time",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-forced-subtitles/releases/download/v1.3.1/ForcedSubtitles_1.3.1.11_jellyfin-10.11.zip",
+        "checksum": "37454f10e0dbb7a95e0599277c09a444",
+        "timestamp": "2026-12-01T23:41:48Z"
+      },
       {
         "version": "1.3.0.12",
         "changelog": "Optional Discord notifications: a list of the subtitles each run downloaded, and alerts when the OpenSubtitles login fails or the daily download limit runs out",
@@ -206,6 +238,22 @@
     "category": "Metadata",
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-plugin-franchise-collections/main/images/logo.png",
     "versions": [
+      {
+        "version": "1.2.1.12",
+        "changelog": "Faster syncs when overriding manual changes: duplicate collections are found without opening every collection for every franchise.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-plugin-franchise-collections/releases/download/v1.2.1/franchise-collections_1.2.1.12_jellyfin-12.zip",
+        "checksum": "d5442fdb31274274a5ecd7c188531f43",
+        "timestamp": "2026-12-01T23:42:24Z"
+      },
+      {
+        "version": "1.2.1.11",
+        "changelog": "Faster syncs when overriding manual changes: duplicate collections are found without opening every collection for every franchise.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-plugin-franchise-collections/releases/download/v1.2.1/franchise-collections_1.2.1.11_jellyfin-10.11.zip",
+        "checksum": "792ae5cba9c14c3558f6f466340b3cb5",
+        "timestamp": "2026-12-01T23:42:24Z"
+      },
       {
         "version": "1.2.0.12",
         "changelog": "Discord messages show pictures: the biggest change of a sync leads with a row of its movie posters and the collection poster, with the rest of the sync listed underneath. Pictures are sent with the message, so Discord does not need to reach your server. Turn them off under Discord notifications, Include pictures.",
@@ -880,12 +928,12 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/JellyfinThemeBuilder/main/assets/thumb.jpg",
     "versions": [
       {
-        "version": "1.2.17.0",
-        "changelog": "Seasonal Picks Banner (the successor to Editor's Choice) keeps its own look: card corners, shadows and borders, Hide Ratings, Home row spacing and title settings no longer change the banner, just as with Editor's Choice. Its buttons still follow your theme.",
+        "version": "1.2.18.0",
+        "changelog": "Pages load faster: the theme script and stylesheet are only downloaded again when they change, instead of on every page load. Less work while scrolling, which helps on TVs and phones.",
         "targetAbi": "12.1.0.0",
-        "sourceUrl": "https://github.com/TNT24/JellyfinThemeBuilder/releases/download/v1.2.17/ThemeBuilder_1.2.17.0.zip",
-        "checksum": "b8f836cab847d6fa4affef3d7f596954",
-        "timestamp": "2026-11-30T23:11:23Z"
+        "sourceUrl": "https://github.com/TNT24/JellyfinThemeBuilder/releases/download/v1.2.18/ThemeBuilder_1.2.18.0.zip",
+        "checksum": "78ac4d8f37563e9e4284cb6498544a01",
+        "timestamp": "2026-12-01T23:33:47Z"
       }
     ]
   }
