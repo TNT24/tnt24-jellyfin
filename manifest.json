@@ -805,6 +805,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks-banner/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.7.12",
+        "changelog": "Fixed: on TV, pressing up from any card but the first in the row under the banner didn't reach the banner. It now goes to the banner's Play button. Fixed: trailers on TVs were given up too soon. A trailer now gets 40 s from when it starts loading (it was 20 s from when the slide appeared), so the server's converted copy has time to start after the original file fails.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.7/SeasonalPicksBanner_1.0.7.12.zip",
+        "checksum": "5a401a7fbc0dd0594778d007ee8ce8c9",
+        "timestamp": "2026-12-02T21:49:30.3423337Z"
+      },
+      {
+        "version": "1.0.7.11",
+        "changelog": "Fixed: on TV, pressing up from any card but the first in the row under the banner didn't reach the banner. It now goes to the banner's Play button. Fixed: trailers on TVs were given up too soon. A trailer now gets 40 s from when it starts loading (it was 20 s from when the slide appeared), so the server's converted copy has time to start after the original file fails.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.7/SeasonalPicksBanner_1.0.7.11.zip",
+        "checksum": "59c8177df44317275996bfec3684eb9d",
+        "timestamp": "2026-12-02T21:49:30.3423337Z"
+      },
+      {
         "version": "1.0.6.12",
         "changelog": "Fixed: after using the arrows, the next trailer stayed paused on its first frame (the pointer was still over the banner) while the backdrop zoomed. With trailers on, pointing at or focusing the banner no longer pauses the trailer or holds the slide: the banner keeps going, and only the pause button stops it. With trailers off, pointing at the banner still pauses it. The slow zoom stops while a trailer plays, easing the backdrop back to its normal size.",
         "targetAbi": "12.1.0.0",
