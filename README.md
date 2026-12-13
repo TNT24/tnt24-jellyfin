@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/plugins-6-00a4dc" alt="6 plugins">
+  <img src="https://img.shields.io/badge/plugins-7-00a4dc" alt="7 plugins">
   <img src="https://img.shields.io/badge/Jellyfin-12.x%20%7C%2010.11.x-00a4dc" alt="Jellyfin 12.x and 10.11.x">
   <img src="https://img.shields.io/badge/notifications-Discord-5865f2" alt="Discord">
 </p>
@@ -31,6 +31,7 @@ Jellyfin installs the right build for your server (12.x or 10.11.x) by itself, a
 | | Plugin | In short | Jellyfin |
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/TNT24/jellyfin-completionist/main/assets/logo.png" width="120" alt=""> | [**Completionist**](#completionist) | Finds what's missing from your TV shows and film collections | 12.x, 10.11.x |
+| <img src="https://raw.githubusercontent.com/TNT24/jellyfin-dvdscreensaver/main/assets/logo.png" width="120" alt=""> | [**DVD Screensaver**](#dvd-screensaver) | The old-school bouncing logo as a screensaver | 12.x, 10.11.x |
 | <img src="https://raw.githubusercontent.com/TNT24/jellyfin-forced-subtitles/main/assets/logo.png" width="120" alt=""> | [**Forced Subtitles**](#forced-subtitles) | Fills in missing forced and foreign-language subtitles | 12.x, 10.11.x |
 | <img src="https://raw.githubusercontent.com/TNT24/jellyfin-plugin-franchise-collections/main/images/logo.png" width="120" alt=""> | [**Franchise Collections**](#franchise-collections) | Makes and maintains movie franchise collections | 12.x, 10.11.x |
 | <img src="https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks/main/docs/logo.png" width="120" alt=""> | [**Seasonal Picks**](#seasonal-picks) | Movie picks from your watch history and the time of year | 12.x, 10.11.x |
@@ -50,6 +51,18 @@ Finds the TV seasons and episodes that have aired, and the films from your colle
 - Runs daily, after library scans, or with **Check now**.
 
 [Read more →](https://github.com/TNT24/jellyfin-completionist)
+
+### DVD Screensaver
+
+The old-school bouncing logo, as a screensaver for the web client. It drifts round a black screen, takes a new colour every time it hits an edge, and flashes when it finally lands exactly in a corner.
+
+- **Starts after a set idle time** and never over a playing video. Any key, click, touch or real mouse move ends it, without also acting on the page behind.
+- **Logos:** the classic DVD look with your own text, text only, or retro logos with no text: disc, VHS tape, CRT TV, film reel and clapperboard.
+- **Your own logos:** upload an SVG or image, give a URL, or paste SVG code. Parts of an SVG drawn in `currentColor` change colour on each bounce.
+- **Counts corner hits**, and sets size and speed as a share of the screen so it looks the same on a phone or a 4K TV.
+- Runs wherever the web client does: browsers, Jellyfin Media Player and the Android and Android TV apps.
+
+[Read more →](https://github.com/TNT24/jellyfin-dvdscreensaver)
 
 ### Forced Subtitles
 
