@@ -24,7 +24,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Merge plugin manifests
         env:
@@ -47,8 +47,17 @@ jobs:
             fi
             jq -e 'type == "array" and length > 0 and all(.[]; (.guid | type == "string") and (.versions | type == "array"))' \
               "parts/$(printf '%02d' "$i").json" > /dev/null || { echo "Not a plugin manifest: $url"; exit 1; }
+            # Every server using this repository installs what these entries point at, so each source may only
+            # offer downloads from its own GitHub releases.
+            [[ "$url" =~ ^https://raw\.githubusercontent\.com/(TNT24/[A-Za-z0-9._-]+)/ ]] || { echo "Not one of our repositories: $url"; exit 1; }
+            jq -e --arg from "https://github.com/${BASH_REMATCH[1]}/releases/download/" \
+              'all(.[].versions[]; (.sourceUrl | type == "string" and startswith($from) and (test("/\\.\\.?(/|$)|[%\\\\?#]") | not)) and (.checksum | type == "string" and test("^[0-9a-fA-F]{32}$")))' \
+              "parts/$(printf '%02d' "$i").json" > /dev/null || { echo "A download isn't from this plugin's own releases, or has no valid checksum: $url"; exit 1; }
           done
-          jq -s 'add | unique_by(.guid) | sort_by(.name | ascii_downcase)' parts/*.json > manifest.json
+          # Two sources with the same ID means one is posing as the other's update, so stop rather than pick one.
+          jq -se 'add | map(.guid | ascii_downcase) | length == (unique | length)' parts/*.json > /dev/null \
+            || { echo "Two plugins have the same guid."; exit 1; }
+          jq -s 'add | sort_by(.name | ascii_downcase)' parts/*.json > manifest.json
           rm -rf parts
           jq -r '.[] | "\(.name): \(.versions[0].version)"' manifest.json
 
