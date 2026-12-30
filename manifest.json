@@ -9,6 +9,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-completionist/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.3.2.12",
+        "changelog": "Checks only load episodes from the libraries you selected. Shows TVmaze did not know are looked up again after a week. Discord, TMDb and TVmaze can no longer make a check wait longer than a minute before trying again.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-completionist/releases/download/v1.3.2/Completionist_1.3.2.12_jellyfin-12.zip",
+        "checksum": "e61d728ab7d9371423ee2983623c4ac4",
+        "timestamp": "2026-12-30T13:48:22Z"
+      },
+      {
+        "version": "1.3.2.11",
+        "changelog": "Checks only load episodes from the libraries you selected. Shows TVmaze did not know are looked up again after a week. Discord, TMDb and TVmaze can no longer make a check wait longer than a minute before trying again.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-completionist/releases/download/v1.3.2/Completionist_1.3.2.11_jellyfin-10.11.zip",
+        "checksum": "289a4c89fd657ff052e752fc44e461da",
+        "timestamp": "2026-12-30T13:48:22Z"
+      },
+      {
         "version": "1.3.1.12",
         "changelog": "Checks are much quicker with a TMDb key: TMDb requests are no longer slowed to TVmaze's pace, and up to 20 seasons come in one request. Episode lists are kept on disk, so a server restart no longer means looking every show up again.",
         "targetAbi": "12.0.0.0",
@@ -116,6 +132,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-dvdscreensaver/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.2.1.12",
+        "changelog": "Custom SVG logos are checked more strictly: a file that is really an HTML page dressed up as an SVG is refused.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-dvdscreensaver/releases/download/v1.2.1/DvdScreensaver_1.2.1.12.zip",
+        "checksum": "d95b71d7479b09a1bed89f2f1055b858",
+        "timestamp": "2026-12-30T13:48:14.7047156Z"
+      },
+      {
+        "version": "1.2.1.11",
+        "changelog": "Custom SVG logos are checked more strictly: a file that is really an HTML page dressed up as an SVG is refused.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-dvdscreensaver/releases/download/v1.2.1/DvdScreensaver_1.2.1.11.zip",
+        "checksum": "51825de02cdcb9965b14b4092b6781e9",
+        "timestamp": "2026-12-30T13:48:14.7047156Z"
+      },
+      {
         "version": "1.2.0.12",
         "changelog": "The Classic logo is now the proper DVD logo, as the old screensavers showed it: slanted DVD letters over a flat disc with a hole. It is drawn rather than typed, so it looks the same on every device. Your own text still shows as slanted lettering over a disc. Custom SVG logos are cleaned more strictly: style blocks, animations, links to other files and outside URLs are removed, so a logo can no longer restyle Jellyfin pages or load anything from other sites. SVGs that set their colours in a style block lose those colours. Clients no longer download every custom logo on each page load: the settings come without them, and only the selected logo is fetched, once, and cached. The settings page allows up to 20 custom logos.",
         "targetAbi": "12.0.0.0",
@@ -158,6 +190,22 @@
     "category": "Subtitles",
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-forced-subtitles/main/assets/logo.png",
     "versions": [
+      {
+        "version": "1.3.4.12",
+        "changelog": "Security: your OpenSubtitles API key and login are only ever sent to opensubtitles.com. Discord can no longer make a scan wait longer than a minute. Removed videos are forgotten faster",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-forced-subtitles/releases/download/v1.3.4/ForcedSubtitles_1.3.4.12_jellyfin-12.zip",
+        "checksum": "6eb7170efb72923f7e12262efeec8859",
+        "timestamp": "2026-12-30T13:48:34Z"
+      },
+      {
+        "version": "1.3.4.11",
+        "changelog": "Security: your OpenSubtitles API key and login are only ever sent to opensubtitles.com. Discord can no longer make a scan wait longer than a minute. Removed videos are forgotten faster",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-forced-subtitles/releases/download/v1.3.4/ForcedSubtitles_1.3.4.11_jellyfin-10.11.zip",
+        "checksum": "d0960c27f70c67e981fb8a853710ffae",
+        "timestamp": "2026-12-30T13:48:37Z"
+      },
       {
         "version": "1.3.3.12",
         "changelog": "The settings page is split into tabs: Account, Downloads, Matching, Notifications, Results and Log. It remembers the last tab, and the Account tab shows a dot when the login needs attention",
@@ -313,6 +361,22 @@
     "category": "Metadata",
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-plugin-franchise-collections/main/images/logo.png",
     "versions": [
+      {
+        "version": "1.2.2.12",
+        "changelog": "Discord can no longer make a sync wait longer than a minute before a message is sent again.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-plugin-franchise-collections/releases/download/v1.2.2/franchise-collections_1.2.2.12_jellyfin-12.zip",
+        "checksum": "3ce90837f4a1867320b8bd11bd13f33f",
+        "timestamp": "2026-12-30T13:48:14Z"
+      },
+      {
+        "version": "1.2.2.11",
+        "changelog": "Discord can no longer make a sync wait longer than a minute before a message is sent again.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-plugin-franchise-collections/releases/download/v1.2.2/franchise-collections_1.2.2.11_jellyfin-10.11.zip",
+        "checksum": "ea9f346420d0c4afbd0dc04d37e85322",
+        "timestamp": "2026-12-30T13:48:14Z"
+      },
       {
         "version": "1.2.1.12",
         "changelog": "Faster syncs when overriding manual changes: duplicate collections are found without opening every collection for every franchise.",
@@ -580,6 +644,22 @@
     "category": "General",
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks/main/docs/logo.png",
     "versions": [
+      {
+        "version": "1.12.2.12",
+        "changelog": "Security: the Suggested screen leaves out saved picks you are no longer allowed to see, for example after a library or age limit changed. \"Not now\" and \"Never\" only accept titles you can see, so made-up entries can no longer fill up the saved list.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks/releases/download/v1.12.2/SeasonalPicks_1.12.2.12.zip",
+        "checksum": "a7de5d9300d6c2638913fce76705a388",
+        "timestamp": "2026-12-30T13:49:03.6652438Z"
+      },
+      {
+        "version": "1.12.2.11",
+        "changelog": "Security: the Suggested screen leaves out saved picks you are no longer allowed to see, for example after a library or age limit changed. \"Not now\" and \"Never\" only accept titles you can see, so made-up entries can no longer fill up the saved list.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks/releases/download/v1.12.2/SeasonalPicks_1.12.2.11.zip",
+        "checksum": "18c4b4f3171818f63821862b7f904599",
+        "timestamp": "2026-12-30T13:49:03.6652438Z"
+      },
       {
         "version": "1.12.1.12",
         "changelog": "Dates are written the UK way, day first: 25/12 in the season start and end boxes, and 28 Dec 2026 on the Suggested screen. New: a \"Date format\" setting on the Seasons tab switches to US dates (12/25, Dec 25) on the settings page, the Suggested screen and in Discord messages. Your seasons' dates stay the same.",
@@ -912,6 +992,22 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/jellyfin-seasonal-picks-banner/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.10.12",
+        "changelog": "Security: library names are shown as plain text on the settings page, so a name can no longer add code to it.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.10/SeasonalPicksBanner_1.0.10.12.zip",
+        "checksum": "5011fac53f5f71b6546c37122282e26e",
+        "timestamp": "2026-12-30T13:48:14.7047156Z"
+      },
+      {
+        "version": "1.0.10.11",
+        "changelog": "Security: library names are shown as plain text on the settings page, so a name can no longer add code to it.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/TNT24/jellyfin-seasonal-picks-banner/releases/download/v1.0.10/SeasonalPicksBanner_1.0.10.11.zip",
+        "checksum": "f1a195ccba53d694dabb8a9a383caae3",
+        "timestamp": "2026-12-30T13:48:14.7047156Z"
+      },
+      {
         "version": "1.0.9.12",
         "changelog": "Trailers no longer play on TV apps that use the desktop or mobile layout (such as Samsung and LG TV apps) unless \"Play trailers on TVs\" is on. Before, that setting only covered Jellyfin's TV layout, so these TVs always played trailers, the heaviest part of the banner. They now show backdrops, which keeps the home screen quick.",
         "targetAbi": "12.1.0.0",
@@ -971,12 +1067,12 @@
     "imageUrl": "https://raw.githubusercontent.com/TNT24/JellyfinThemeBuilder/main/assets/thumb.jpg",
     "versions": [
       {
-        "version": "1.2.18.0",
-        "changelog": "Pages load faster: the theme script and stylesheet are only downloaded again when they change, instead of on every page load. Less work while scrolling, which helps on TVs and phones.",
+        "version": "1.2.19.0",
+        "changelog": "Security: saved theme values are shown as plain text on the settings page and in the editor, so they can no longer add code to it. Error details no longer appear in the public theme stylesheet.",
         "targetAbi": "12.1.0.0",
-        "sourceUrl": "https://github.com/TNT24/JellyfinThemeBuilder/releases/download/v1.2.18/ThemeBuilder_1.2.18.0.zip",
-        "checksum": "78ac4d8f37563e9e4284cb6498544a01",
-        "timestamp": "2026-12-01T23:33:47Z"
+        "sourceUrl": "https://github.com/TNT24/JellyfinThemeBuilder/releases/download/v1.2.19/ThemeBuilder_1.2.19.0.zip",
+        "checksum": "85dda3e6c275f3fca94d8a46b568c86a",
+        "timestamp": "2026-12-30T13:50:09Z"
       }
     ]
   }
